@@ -16,3 +16,11 @@ st.subheader("data science and machine learning")
 st.subheader("data analysis")
 st.subheader("python")
 st.subheader("sql")
+st.subheader("dsa")
+
+st.sidebaar.title("menu")
+st.sidebaar.markdown("""
+---home 
+about
+contact
+""")
