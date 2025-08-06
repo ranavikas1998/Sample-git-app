@@ -11,3 +11,7 @@ with col2:
     st.write("""   # Writes the paragraph in the second column
     Applying for a passport under the Tatkal scheme...
     """)
+st.header("course offered")
+st.subheader("data science")
+st.subheader("data analysis")
+st.subheader("data engineering")
