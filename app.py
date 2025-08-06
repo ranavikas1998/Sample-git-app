@@ -12,8 +12,7 @@ with col2:
     Applying for a passport under the Tatkal scheme...
     """)
 st.header("course offered")
-st.subheader("data science")
+st.subheader("data science and machine learning")
 st.subheader("data analysis")
-st.subheader("data engineering")
 st.subheader("python")
 st.subheader("sql")
