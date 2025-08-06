@@ -9,7 +9,7 @@ with col1:
 
 with col2:
     st.write("""   # Writes the paragraph in the second column
-    Applying for a passport under the Tatkal scheme...
+    Applying for a passport under the  scheme...
     """)
 st.header("course offered")
 st.subheader("data science and machine learning")
