@@ -21,6 +21,8 @@ st.subheader("dsa")
 st.sidebaar.title("menu")
 st.sidebaar.markdown("""
 ---home 
-about
-contact
+--about
+--contact
+--career
+--login
 """)
